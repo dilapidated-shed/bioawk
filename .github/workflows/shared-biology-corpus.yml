@@ -7,7 +7,7 @@ on:
       - '.github/workflows/shared-biology-corpus.yml'
   push:
     branches:
-      - master
+      - bioawk
     paths:
       - 'sample data/**'
       - '.github/workflows/shared-biology-corpus.yml'
